@@ -278,3 +278,68 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
 .lang-switch a{font-family:'Prompt',sans-serif;font-weight:700;font-size:11.5px;text-decoration:none;color:var(--ink);border:2px solid var(--ink);border-radius:100px;padding:6px 11px;background:var(--paper);transition:.2s}
 .lang-switch a.active,.lang-switch a:hover{background:var(--tea);color:#fff}
 @media(max-width:480px){.lang-switch a{padding:5px 8px;font-size:10.5px}}
+
+/* ══════════════ 📱 MOBILE RESPONSIVE ══════════════ */
+/* iOS Safari: ความสูงจอจริง (ไม่รวมแถบ address bar) */
+#hero{min-height:100svh}
+
+/* hamburger */
+.nav-burger{display:none;background:var(--paper);border:2.5px solid var(--ink);border-radius:12px;width:42px;height:42px;align-items:center;justify-content:center;box-shadow:3px 3px 0 var(--ink);cursor:pointer;padding:0;transition:.2s}
+.nav-burger:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}
+.nav-burger svg{pointer-events:none}
+@media(max-width:760px){
+  .nav-burger{display:flex}
+  nav.menu-open .nav-links{
+    display:flex;flex-direction:column;gap:4px;list-style:none;
+    position:absolute;top:calc(100% + 8px);left:14px;right:14px;
+    background:var(--paper);border:3px solid var(--ink);border-radius:20px;
+    box-shadow:6px 6px 0 var(--ink);padding:12px;z-index:7001;
+  }
+  nav.menu-open .nav-links a{display:block;padding:12px 14px;border-radius:12px;font-size:16px}
+  nav.menu-open .nav-links a:hover{background:var(--bg)}
+  nav.menu-open .nav-links a::after{display:none}
+  nav{background:rgba(255,244,226,.92);backdrop-filter:blur(14px);border-bottom:2.5px solid var(--ink);padding:12px 4vw}
+}
+@media(max-width:480px){
+  .logo small{display:none}
+  .logo{font-size:19px}
+  .logo svg{width:26px;height:26px}
+}
+
+/* จอเล็ก: ลดความแน่น + จัด doodle ไม่ให้ทับเนื้อหา */
+@media(max-width:640px){
+  section{padding:72px 6vw}
+  #hero{padding:110px 6vw 56px}
+  .hero-grid{gap:30px}
+  .hero-title{font-size:clamp(42px,13vw,64px)}
+  .hero-sub{font-size:14.5px}
+  .hero-eyebrow{font-size:10px;padding:7px 15px}
+  .hero-stats{gap:10px}
+  .stat{padding:10px 15px}
+  .glass-svg{width:min(62vw,290px)}
+  .orbit{width:min(88vw,400px);height:min(88vw,400px)}
+  .cloud-2,.leaf-1{display:none}
+  .sun-doodle{width:54px;top:12%;left:4%}
+  .cloud-1{width:76px;top:14%;right:5%}
+  .boba-1{width:48px;bottom:6%;right:5%}
+  .sparkle-1{top:24%;left:8%}
+  .sparkle-2{bottom:12%;right:24%}
+  .sec-title{font-size:clamp(28px,7.5vw,40px)}
+  .numbers{gap:14px}
+  .num-cell{padding:26px 14px}
+  .story-grid{gap:44px;margin-top:44px}
+  .craft-cards,.menu-grid,.branch-grid{margin-top:44px}
+  .pullquote{padding:22px 22px;font-size:16px}
+  .marquee{padding:14px 0}
+  .cta-box{border-radius:26px}
+  .cta-links{gap:12px}
+  .cta-links .btn{width:100%;justify-content:center}
+  .center-note{flex-direction:column;gap:10px}
+  footer{padding:50px 5vw 28px;gap:26px}
+  .foot-row{flex-direction:column;text-align:center;gap:14px}
+}
+/* จอแคบมาก: ซ่อนปุ่มสั่งใน nav (มีปุ่มสั่งในหน้าอยู่แล้ว) กันเบียดกัน */
+@media(max-width:430px){
+  .nav-cta{display:none}
+  .nav-right{gap:10px}
+}

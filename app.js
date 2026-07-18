@@ -89,3 +89,11 @@ hero.addEventListener('mousemove',e=>{
   const x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*10;
   glass.style.translate=`${x}px ${y}px`;
 });
+
+// ---------- mobile hamburger menu ----------
+const burger=document.querySelector('.nav-burger');
+if(burger){
+  burger.addEventListener('click',()=>nav.classList.toggle('menu-open'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('menu-open')));
+  window.addEventListener('scroll',()=>nav.classList.remove('menu-open'),{passive:true});
+}
