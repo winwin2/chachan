@@ -544,40 +544,12 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
         <p>วันนี้เจ้าของยังคงดูแลทุกรายละเอียดเอง ตั้งแต่การคุมรสชาติ วัตถุดิบ ไปจนถึงหน้าร้าน เพราะเชื่อว่า<b>คุณภาพต้องมาก่อนการขยายสาขา</b> — แฟรนไชส์ไว้ทีหลัง รสชาติที่นิ่งและมาตรฐานเดียวกันทุกแก้วต้องมาก่อน</p>
       </div>
 
-      <div class="timeline reveal">
-        <div class="tl-item">
-          <h4><span>Chapter 01</span>จุดเริ่มต้นในห้องคอนโด รัชดา 6</h4>
-          <p>เจ้าของวัย 19 เริ่มทดลองชงชาไทยในห้องคอนโดย่านรัชดา 6 ชิมเอง แบ่งให้เพื่อนและคนใกล้ชิดลองชิม ปรับสูตรจนได้รสที่ "ใช่"</p>
-        </div>
-        <div class="tl-item">
-          <h4><span>Chapter 02</span>ปากต่อปาก</h4>
-          <p>เพื่อนที่ได้ชิมเริ่มบอกต่อ ออเดอร์แรก ๆ มาจากคนรู้จัก แล้วขยายวงไปเรื่อย ๆ ไม่ต้องยิงแอดสักบาท ยอดขายโตเร็วกว่าที่คิดไว้มาก</p>
-        </div>
-        <div class="tl-item">
-          <h4><span>Chapter 03</span>สาขาแรก — รัชดา 6</h4>
-          <p>จากห้องคอนโดสู่หน้าร้านจริงที่ Noble รัชดา 6 ตึก 1 จุดกำเนิดของ ChaChan ที่ยังเปิดเสิร์ฟอยู่จนถึงวันนี้</p>
-        </div>
-        <div class="tl-item">
-          <h4><span>Chapter 04</span>สาขาสอง — เพชรบุรี 5</h4>
-          <p>ขยายมาใกล้ BTS พญาไท ตกแต่งโทนส้ม-ขาว อบอุ่น นั่งชิลได้ เปิดยาวถึงดึก</p>
-        </div>
-        <div class="tl-item">
-          <h4><span>Chapter 05</span>สาขาสาม — เซ็นทรัลลาดพร้าว</h4>
-          <p>ก้าวเข้าห้างใหญ่ครั้งแรกที่เซ็นทรัลลาดพร้าว ชั้น 4 โซนพลาซ่า พาชาไทยแก้วโปรดไปหาคนเมืองมากขึ้น</p>
-        </div>
-        <div class="tl-item">
-          <h4><span>Next Chapter</span>คุณภาพก่อนแฟรนไชส์</h4>
-          <p>เป้าหมายต่อไปคือพัฒนาแบรนด์และความนิ่งของรสชาติให้แข็งแรง ก่อนเปิดโอกาสแฟรนไชส์ในอนาคต</p>
-        </div>
-      </div>
+      <!-- ✏️ ไทม์ไลน์: แก้ได้ที่ไฟล์ content.js (ส่วน timeline) -->
+      <div class="timeline reveal" id="timeline"></div>
     </div>
 
-    <div class="numbers reveal">
-      <div class="num-cell"><b data-count="19">0</b><span>ปี — อายุผู้ก่อตั้ง</span></div>
-      <div class="num-cell"><b data-count="3">0</b><span>สาขาทั่วกรุงเทพฯ</span></div>
-      <div class="num-cell"><b data-count="4.9" data-decimal="1">0</b><span>คะแนนรีวิวเฉลี่ย</span></div>
-      <div class="num-cell"><b data-count="898">0</b><span>รีวิวจากลูกค้าจริง</span></div>
-    </div>
+    <!-- ✏️ ตัวเลขสถิติ: แก้ได้ที่ไฟล์ content.js (ส่วน stats) -->
+    <div class="numbers reveal" id="numbers"></div>
   </div>
 </section>
 
@@ -639,36 +611,12 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
       <p>ชงสดทุกออเดอร์ เลือกระดับความหวานได้ มีทั้งชา กาแฟ มัทฉะ และเมนูปั่น</p>
     </div>
 
-    <div class="menu-grid">
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Signature</span><h3>ชาไทยซิกเนเจอร์ (เข้มข้น) <span class="price">฿70</span></h3><p>ตัวชูโรงของร้าน ชาไทยรสเข้มหอมละมุน สมดุลหวาน-มันกำลังดี แก้วที่ทำให้คนกลับมาซ้ำทุกวัน</p>
-      </div>
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Must Try</span><h3>ชาไทยโกโก้ (เข้มข้น) <span class="price">฿75</span></h3><p>ส่วนผสมที่ไม่น่าเข้ากันแต่ลงตัวสุด ๆ ชาไทยเข้ม ๆ เจอโกโก้หอมขม กลายเป็นเมนูลับที่แฟนคลับบอกต่อ</p>
-      </div>
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Healthy</span><h3>ชาไทยนมโอ๊ต 0% น้ำตาล <span class="price">฿75</span></h3><p>ไม่มีนมข้น ไม่มีครีมเทียม ใช้นมโอ๊ตล้วน หอมชาเต็ม ๆ ดื่มได้ทุกวันแบบสบายใจ</p>
-      </div>
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Classic</span><h3>ชานมมะลิ <span class="price">฿65</span></h3><p>ชามะลิหอมละมุนผสมนมเนียนนุ่ม กลิ่นดอกมะลิชัดเจน สายซอฟต์ต้องลอง</p>
-      </div>
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Matcha</span><h3>มัทฉะลาเต้ <span class="price">฿80</span></h3><p>มัทฉะเข้มสีสวย รสอูมามิชัด สำหรับสายเขียวโดยเฉพาะ มีแบบ Pure Matcha 0% น้ำตาลด้วย</p>
-      </div>
-      <div class="menu-card reveal">
-        <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
-        <span class="tag">Frappe</span><h3>ชาไทยโอรีโอ้ปั่น <span class="price">฿85</span></h3><p>ชาไทยเข้มข้นปั่นเนียนกับโอรีโอ้กรุบ ๆ หวานมันเต็มคำ แก้วโปรดของสายของหวาน</p>
-      </div>
-    </div>
+    <!-- ✏️ เมนู: เพิ่ม/ลบ/แก้ราคาได้ที่ไฟล์ content.js (ส่วน menu) -->
+    <div class="menu-grid" id="menu-grid"></div>
 
     <p class="menu-note reveal">
       <svg viewBox="0 0 24 24"><use href="#i-cup" color="#D96A1F"/></svg>
-      มีอีกกว่า 20 เมนู — ชาดำ ชาอัสสัม ชามะนาว กาแฟไทย เอสเพรสโซ่ สมูทตี้ และชาไทยขวดชงสด ฿60 · เซ็ต 4 แก้ว ฿265
+      <span id="menu-note-text"></span>
     </p>
   </div>
 </section>
@@ -680,35 +628,8 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
       <div class="sec-eyebrow">Locations · สาขา</div>
       <h2 class="sec-title">แวะมา<em>ชนแก้ว</em>กันได้</h2>
     </div>
-    <div class="branch-grid">
-      <div class="branch-card reveal">
-        <div class="pin-badge"><svg viewBox="0 0 24 24"><use href="#i-pin" color="#FFFDF6"/></svg></div>
-        <h3>สาขารัชดา 6 — Noble ตึก 1</h3>
-        <p>สาขาแรกและจุดกำเนิดของเรา จากห้องคอนโดสู่หน้าร้านจริงในโครงการ Noble รัชดา 6 ตึก 1 สั่งเดลิเวอรีถึงบ้านได้เลย</p>
-        <span class="hours">เปิด 10:00 น. เป็นต้นไป</span>
-        <div class="order-row">
-          <a class="btn green small" href="https://www.wongnai.com/delivery/businesses/2600063AD/order" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>สั่ง LINE MAN</a>
-        </div>
-      </div>
-      <div class="branch-card reveal">
-        <div class="pin-badge"><svg viewBox="0 0 24 24"><use href="#i-pin" color="#FFFDF6"/></svg></div>
-        <h3>สาขาเพชรบุรี 5 — พญาไท</h3>
-        <p>296/22 ซอยเพชรบุรี 5 เดินจาก BTS พญาไทไม่กี่นาที ร้านโทนส้ม-ขาวอบอุ่น มีที่นั่งชิล เปิดยาวถึงดึก</p>
-        <span class="hours">คาเฟ่ชาไทย เปิดถึงดึก</span>
-        <div class="order-row">
-          <a class="btn green small" href="https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>สั่ง LINE MAN</a>
-        </div>
-      </div>
-      <div class="branch-card reveal">
-        <div class="pin-badge"><svg viewBox="0 0 24 24"><use href="#i-pin" color="#FFFDF6"/></svg></div>
-        <h3>สาขาเซ็นทรัลลาดพร้าว — ชั้น 4</h3>
-        <p>ก้าวสำคัญสู่ห้างใหญ่ ชั้น 4 โซนพลาซ่า (ตรงข้ามร้านกับข้าวกับปลา) เดินห้างเสร็จแวะชนแก้วได้เลย</p>
-        <span class="hours">เปิดทุกวัน 10:00 – 21:00 น.</span>
-        <div class="order-row">
-          <a class="btn green small" href="https://www.wongnai.com/delivery/businesses/3394672Bz/order" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>สั่ง LINE MAN</a>
-        </div>
-      </div>
-    </div>
+    <!-- ✏️ สาขา: เพิ่ม/ลบ/แก้ได้ที่ไฟล์ content.js (ส่วน branches) -->
+    <div class="branch-grid" id="branch-grid"></div>
     <div class="center-note reveal">
       หรือค้นหา "ChaChan ชาฉัน" ได้ใน
       <a class="btn green small" href="https://food.grab.com/th/th/restaurants?search=chachan%20%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>GrabFood</a>
@@ -749,7 +670,43 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
   </footer>
 </section>
 
+<script src="content.js"></script>
 <script>
+// ---------- render content from content.js ----------
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+
+document.getElementById('timeline').innerHTML=CONTENT.timeline.map(t=>`
+  <div class="tl-item">
+    <h4><span>${esc(t.tag)}</span>${esc(t.title)}</h4>
+    <p>${esc(t.text)}</p>
+  </div>`).join('');
+
+document.getElementById('numbers').innerHTML=CONTENT.stats.map(s=>`
+  <div class="num-cell">
+    <b data-count="${s.value}"${s.decimal?` data-decimal="${s.decimal}"`:''}${s.suffix?` data-suffix="${esc(s.suffix)}"`:''}>0</b>
+    <span>${esc(s.label)}</span>
+  </div>`).join('');
+
+document.getElementById('menu-grid').innerHTML=CONTENT.menu.map(m=>`
+  <div class="menu-card reveal">
+    <svg class="cup-mini" viewBox="0 0 24 24"><use href="#i-cup" color="#47261A"/></svg>
+    <span class="tag">${esc(m.tag)}</span>
+    <h3>${esc(m.name)} <span class="price">${esc(m.price)}</span></h3>
+    <p>${esc(m.desc)}</p>
+  </div>`).join('');
+document.getElementById('menu-note-text').textContent=CONTENT.menuNote;
+
+document.getElementById('branch-grid').innerHTML=CONTENT.branches.map(b=>`
+  <div class="branch-card reveal">
+    <div class="pin-badge"><svg viewBox="0 0 24 24"><use href="#i-pin" color="#FFFDF6"/></svg></div>
+    <h3>${esc(b.name)}</h3>
+    <p>${esc(b.desc)}</p>
+    <span class="hours">${esc(b.hours)}</span>
+    <div class="order-row">${(b.links||[]).map(l=>`
+      <a class="btn green small" href="${esc(l.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>${esc(l.label)}</a>`).join('')}
+    </div>
+  </div>`).join('');
+
 // ---------- preloader ----------
 window.addEventListener('load',()=>{
   setTimeout(()=>document.getElementById('preloader').classList.add('done'),1300);
@@ -792,7 +749,7 @@ const cio=new IntersectionObserver(es=>es.forEach(e=>{
   const t0=performance.now(),dur=1600;
   (function tick(t){
     const p=Math.min((t-t0)/dur,1),ease=1-Math.pow(1-p,3);
-    el.textContent=(target*ease).toFixed(dec)+(el.dataset.count==='898'?'+':'');
+    el.textContent=(target*ease).toFixed(dec)+(el.dataset.suffix||'');
     if(p<1)requestAnimationFrame(tick);
   })(t0);
 }),{threshold:.6});
