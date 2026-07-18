@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://chachan.tea/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/"/>
+  </url>
+  <url>
+    <loc>https://chachan.tea/en/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/"/>
+  </url>
+  <url>
+    <loc>https://chachan.tea/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/"/>
+  </url>
+</urlset>

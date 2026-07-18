@@ -1,131 +1,173 @@
 /* ═══════════════════════════════════════════════════════════════
-   🧡 CONTENT.JS — ไฟล์คอนเทนต์ของเว็บ ChaChan
-   แก้ไฟล์นี้ไฟล์เดียว เว็บจะอัปเดตเอง (เซฟแล้วกด refresh)
+   🧡 CONTENT.JS — ไฟล์คอนเทนต์ของเว็บ ChaChan (3 ภาษา)
+   แก้ไฟล์นี้ไฟล์เดียว ทุกหน้า (ไทย/EN/中文) อัปเดตเอง
 
-   กติกาง่าย ๆ:
-   - ข้อความอยู่ในเครื่องหมายคำพูด '...' ห้ามลบเครื่องหมายคำพูด
-   - แต่ละรายการจบด้วยเครื่องหมายจุลภาค ,
-   - อยากเพิ่ม: copy ทั้งบล็อก { ... }, ไปวางต่อท้าย
-   - อยากลบ: ลบทั้งบล็อก { ... }, ทิ้ง
+   โครงสร้าง: th = ไทย, en = อังกฤษ, zh = จีน
+   เพิ่มเมนูใหม่ = copy บล็อก { ... }, วางต่อท้ายทั้ง 3 ภาษา
+   (ถ้ายังไม่มีคำแปล ใส่ภาษาไทยไปก่อนได้ เว็บไม่พัง)
+
+   กติกา: ห้ามลบเครื่องหมายคำพูด '...' และจุลภาค , ท้ายบล็อก
    ═══════════════════════════════════════════════════════════════ */
 
-const CONTENT = {
+const CONTENT_ALL = {
 
-  /* ── 📊 ตัวเลขสถิติ (แถบ 4 ช่องท้ายเรื่องราว) ──
-     value: ตัวเลข | label: คำอธิบาย
-     decimal: 1 = โชว์ทศนิยม 1 ตำแหน่ง | suffix: '+' = มีเครื่องหมาย + ต่อท้าย */
+/* ═══════════════ 🇹🇭 ภาษาไทย ═══════════════ */
+th: {
   stats: [
     { value: 19,  label: 'ปี — อายุผู้ก่อตั้ง' },
     { value: 3,   label: 'สาขาทั่วกรุงเทพฯ' },
     { value: 4.9, label: 'คะแนนรีวิวเฉลี่ย', decimal: 1 },
     { value: 898, label: 'รีวิวจากลูกค้าจริง', suffix: '+' },
   ],
-
-  /* ── 📖 ไทม์ไลน์เรื่องราว (เพิ่มบทใหม่ = copy บล็อกไปต่อท้าย) ── */
   timeline: [
-    {
-      tag: 'Chapter 01',
-      title: 'จุดเริ่มต้นในห้องคอนโด รัชดา 6',
-      text: 'เจ้าของวัย 19 เริ่มทดลองชงชาไทยในห้องคอนโดย่านรัชดา 6 ชิมเอง แบ่งให้เพื่อนและคนใกล้ชิดลองชิม ปรับสูตรจนได้รสที่ "ใช่"',
-    },
-    {
-      tag: 'Chapter 02',
-      title: 'ปากต่อปาก',
-      text: 'เพื่อนที่ได้ชิมเริ่มบอกต่อ ออเดอร์แรก ๆ มาจากคนรู้จัก แล้วขยายวงไปเรื่อย ๆ ไม่ต้องยิงแอดสักบาท ยอดขายโตเร็วกว่าที่คิดไว้มาก',
-    },
-    {
-      tag: 'Chapter 03',
-      title: 'สาขาแรก — รัชดา 6',
-      text: 'จากห้องคอนโดสู่หน้าร้านจริงที่ Noble รัชดา 6 ตึก 1 จุดกำเนิดของ ChaChan ที่ยังเปิดเสิร์ฟอยู่จนถึงวันนี้',
-    },
-    {
-      tag: 'Chapter 04',
-      title: 'สาขาสอง — เพชรบุรี 5',
-      text: 'ขยายมาใกล้ BTS พญาไท ตกแต่งโทนส้ม-ขาว อบอุ่น นั่งชิลได้ เปิดยาวถึงดึก',
-    },
-    {
-      tag: 'Chapter 05',
-      title: 'สาขาสาม — เซ็นทรัลลาดพร้าว',
-      text: 'ก้าวเข้าห้างใหญ่ครั้งแรกที่เซ็นทรัลลาดพร้าว ชั้น 4 โซนพลาซ่า พาชาไทยแก้วโปรดไปหาคนเมืองมากขึ้น',
-    },
-    {
-      tag: 'Next Chapter',
-      title: 'คุณภาพก่อนแฟรนไชส์',
-      text: 'เป้าหมายต่อไปคือพัฒนาแบรนด์และความนิ่งของรสชาติให้แข็งแรง ก่อนเปิดโอกาสแฟรนไชส์ในอนาคต',
-    },
+    { tag: 'Chapter 01', title: 'จุดเริ่มต้นในห้องคอนโด รัชดา 6',
+      text: 'เจ้าของวัย 19 เริ่มทดลองชงชาไทยในห้องคอนโดย่านรัชดา 6 ชิมเอง แบ่งให้เพื่อนและคนใกล้ชิดลองชิม ปรับสูตรจนได้รสที่ "ใช่"' },
+    { tag: 'Chapter 02', title: 'ปากต่อปาก',
+      text: 'เพื่อนที่ได้ชิมเริ่มบอกต่อ ออเดอร์แรก ๆ มาจากคนรู้จัก แล้วขยายวงไปเรื่อย ๆ ไม่ต้องยิงแอดสักบาท ยอดขายโตเร็วกว่าที่คิดไว้มาก' },
+    { tag: 'Chapter 03', title: 'สาขาแรก — รัชดา 6',
+      text: 'จากห้องคอนโดสู่หน้าร้านจริงที่ Noble รัชดา 6 ตึก 1 จุดกำเนิดของ ChaChan ที่ยังเปิดเสิร์ฟอยู่จนถึงวันนี้' },
+    { tag: 'Chapter 04', title: 'สาขาสอง — เพชรบุรี 5',
+      text: 'ขยายมาใกล้ BTS พญาไท ตกแต่งโทนส้ม-ขาว อบอุ่น นั่งชิลได้ เปิดยาวถึงดึก' },
+    { tag: 'Chapter 05', title: 'สาขาสาม — เซ็นทรัลลาดพร้าว',
+      text: 'ก้าวเข้าห้างใหญ่ครั้งแรกที่เซ็นทรัลลาดพร้าว ชั้น 4 โซนพลาซ่า พาชาไทยแก้วโปรดไปหาคนเมืองมากขึ้น' },
+    { tag: 'Next Chapter', title: 'คุณภาพก่อนแฟรนไชส์',
+      text: 'เป้าหมายต่อไปคือพัฒนาแบรนด์และความนิ่งของรสชาติให้แข็งแรง ก่อนเปิดโอกาสแฟรนไชส์ในอนาคต' },
   ],
-
-  /* ── 🥤 เมนูแนะนำ (การ์ดในหน้าเว็บ — เพิ่ม/ลบ/แก้ราคาได้ตามใจ)
-     tag: ป้ายมุมการ์ด | name: ชื่อเมนู | price: ราคา | desc: คำอธิบาย ── */
   menu: [
-    {
-      tag: 'Signature',
-      name: 'ชาไทยซิกเนเจอร์ (เข้มข้น)',
-      price: '฿70',
-      desc: 'ตัวชูโรงของร้าน ชาไทยรสเข้มหอมละมุน สมดุลหวาน-มันกำลังดี แก้วที่ทำให้คนกลับมาซ้ำทุกวัน',
-    },
-    {
-      tag: 'Must Try',
-      name: 'ชาไทยโกโก้ (เข้มข้น)',
-      price: '฿75',
-      desc: 'ส่วนผสมที่ไม่น่าเข้ากันแต่ลงตัวสุด ๆ ชาไทยเข้ม ๆ เจอโกโก้หอมขม กลายเป็นเมนูลับที่แฟนคลับบอกต่อ',
-    },
-    {
-      tag: 'Healthy',
-      name: 'ชาไทยนมโอ๊ต 0% น้ำตาล',
-      price: '฿75',
-      desc: 'ไม่มีนมข้น ไม่มีครีมเทียม ใช้นมโอ๊ตล้วน หอมชาเต็ม ๆ ดื่มได้ทุกวันแบบสบายใจ',
-    },
-    {
-      tag: 'Classic',
-      name: 'ชานมมะลิ',
-      price: '฿65',
-      desc: 'ชามะลิหอมละมุนผสมนมเนียนนุ่ม กลิ่นดอกมะลิชัดเจน สายซอฟต์ต้องลอง',
-    },
-    {
-      tag: 'Matcha',
-      name: 'มัทฉะลาเต้',
-      price: '฿80',
-      desc: 'มัทฉะเข้มสีสวย รสอูมามิชัด สำหรับสายเขียวโดยเฉพาะ มีแบบ Pure Matcha 0% น้ำตาลด้วย',
-    },
-    {
-      tag: 'Frappe',
-      name: 'ชาไทยโอรีโอ้ปั่น',
-      price: '฿85',
-      desc: 'ชาไทยเข้มข้นปั่นเนียนกับโอรีโอ้กรุบ ๆ หวานมันเต็มคำ แก้วโปรดของสายของหวาน',
-    },
+    { tag: 'Signature', name: 'ชาไทยซิกเนเจอร์ (เข้มข้น)', price: '฿70',
+      desc: 'ตัวชูโรงของร้าน ชาไทยรสเข้มหอมละมุน สมดุลหวาน-มันกำลังดี แก้วที่ทำให้คนกลับมาซ้ำทุกวัน' },
+    { tag: 'Must Try', name: 'ชาไทยโกโก้ (เข้มข้น)', price: '฿75',
+      desc: 'ส่วนผสมที่ไม่น่าเข้ากันแต่ลงตัวสุด ๆ ชาไทยเข้ม ๆ เจอโกโก้หอมขม กลายเป็นเมนูลับที่แฟนคลับบอกต่อ' },
+    { tag: 'Healthy', name: 'ชาไทยนมโอ๊ต 0% น้ำตาล', price: '฿75',
+      desc: 'ไม่มีนมข้น ไม่มีครีมเทียม ใช้นมโอ๊ตล้วน หอมชาเต็ม ๆ ดื่มได้ทุกวันแบบสบายใจ' },
+    { tag: 'Classic', name: 'ชานมมะลิ', price: '฿65',
+      desc: 'ชามะลิหอมละมุนผสมนมเนียนนุ่ม กลิ่นดอกมะลิชัดเจน สายซอฟต์ต้องลอง' },
+    { tag: 'Matcha', name: 'มัทฉะลาเต้', price: '฿80',
+      desc: 'มัทฉะเข้มสีสวย รสอูมามิชัด สำหรับสายเขียวโดยเฉพาะ มีแบบ Pure Matcha 0% น้ำตาลด้วย' },
+    { tag: 'Frappe', name: 'ชาไทยโอรีโอ้ปั่น', price: '฿85',
+      desc: 'ชาไทยเข้มข้นปั่นเนียนกับโอรีโอ้กรุบ ๆ หวานมันเต็มคำ แก้วโปรดของสายของหวาน' },
   ],
-
-  /* ── หมายเหตุใต้เมนู ── */
   menuNote: 'มีอีกกว่า 20 เมนู — ชาดำ ชาอัสสัม ชามะนาว กาแฟไทย เอสเพรสโซ่ สมูทตี้ และชาไทยขวดชงสด ฿60 · เซ็ต 4 แก้ว ฿265',
-
-  /* ── 📍 สาขา (เปิดสาขาใหม่เมื่อไหร่ copy บล็อกไปต่อท้ายได้เลย)
-     links: ปุ่มสั่ง ใส่กี่ปุ่มก็ได้ ── */
   branches: [
-    {
-      name: 'สาขารัชดา 6 — Noble ตึก 1',
+    { name: 'สาขารัชดา 6 — Noble ตึก 1',
       desc: 'สาขาแรกและจุดกำเนิดของเรา จากห้องคอนโดสู่หน้าร้านจริงในโครงการ Noble รัชดา 6 ตึก 1 สั่งเดลิเวอรีถึงบ้านได้เลย',
       hours: 'เปิด 10:00 น. เป็นต้นไป',
-      links: [
-        { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/2600063AD/order' },
-      ],
-    },
-    {
-      name: 'สาขาเพชรบุรี 5 — พญาไท',
+      links: [ { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/2600063AD/order' } ] },
+    { name: 'สาขาเพชรบุรี 5 — พญาไท',
       desc: '296/22 ซอยเพชรบุรี 5 เดินจาก BTS พญาไทไม่กี่นาที ร้านโทนส้ม-ขาวอบอุ่น มีที่นั่งชิล เปิดยาวถึงดึก',
       hours: 'คาเฟ่ชาไทย เปิดถึงดึก',
-      links: [
-        { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5' },
-      ],
-    },
-    {
-      name: 'สาขาเซ็นทรัลลาดพร้าว — ชั้น 4',
+      links: [ { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5' } ] },
+    { name: 'สาขาเซ็นทรัลลาดพร้าว — ชั้น 4',
       desc: 'ก้าวสำคัญสู่ห้างใหญ่ ชั้น 4 โซนพลาซ่า (ตรงข้ามร้านกับข้าวกับปลา) เดินห้างเสร็จแวะชนแก้วได้เลย',
       hours: 'เปิดทุกวัน 10:00 – 21:00 น.',
-      links: [
-        { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/3394672Bz/order' },
-      ],
-    },
+      links: [ { label: 'สั่ง LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/3394672Bz/order' } ] },
   ],
+},
+
+/* ═══════════════ 🇬🇧 English ═══════════════ */
+en: {
+  stats: [
+    { value: 19,  label: "Founder's age" },
+    { value: 3,   label: 'Branches in Bangkok' },
+    { value: 4.9, label: 'Average rating', decimal: 1 },
+    { value: 898, label: 'Real customer reviews', suffix: '+' },
+  ],
+  timeline: [
+    { tag: 'Chapter 01', title: 'It began in a condo on Ratchada 6',
+      text: 'A 19-year-old started brewing Thai tea in a condo room on Ratchada 6 — tasting it, sharing it with friends and family, and tweaking the recipe until it was just right.' },
+    { tag: 'Chapter 02', title: 'Word of mouth',
+      text: 'Friends told friends. The first orders came from people they knew, then the circle kept growing — without a single baht spent on ads.' },
+    { tag: 'Chapter 03', title: 'First shop — Ratchada 6',
+      text: "From the condo to a real storefront at Noble Ratchada 6, Building 1 — ChaChan's birthplace, still serving today." },
+    { tag: 'Chapter 04', title: 'Second shop — Phetchaburi 5',
+      text: 'Steps from BTS Phaya Thai. A warm orange-and-white café with comfy seats, open late into the night.' },
+    { tag: 'Chapter 05', title: 'Third shop — Central Ladprao',
+      text: 'Our first step into a major mall: 4th floor, Plaza zone — bringing the favorite glass to even more people.' },
+    { tag: 'Next Chapter', title: 'Quality before franchise',
+      text: 'The goal: strengthen the brand and keep every glass consistent before opening up franchising.' },
+  ],
+  menu: [
+    { tag: 'Signature', name: 'Signature Thai Tea (Strong)', price: '฿70',
+      desc: 'Our star. Bold, fragrant Thai tea with the perfect balance of sweet and creamy — the glass people come back for every day.' },
+    { tag: 'Must Try', name: 'Thai Tea Cocoa (Strong)', price: '฿75',
+      desc: 'An unlikely duo that just works: bold Thai tea meets rich cocoa. The secret menu fans keep telling each other about.' },
+    { tag: 'Healthy', name: 'Oat Milk Thai Tea, 0% Sugar', price: '฿75',
+      desc: 'No condensed milk, no creamer — just oat milk and full-bodied tea. Guilt-free, every single day.' },
+    { tag: 'Classic', name: 'Jasmine Milk Tea', price: '฿65',
+      desc: 'Silky milk tea with a clear jasmine aroma. For those who like it soft and fragrant.' },
+    { tag: 'Matcha', name: 'Matcha Latte', price: '฿80',
+      desc: 'Deep-green matcha with a clear umami note. Pure Matcha with 0% sugar is also available.' },
+    { tag: 'Frappe', name: 'Thai Tea Oreo Frappe', price: '฿85',
+      desc: "Bold Thai tea blended smooth with crunchy Oreo. The dessert lover's favorite." },
+  ],
+  menuNote: '20+ more drinks — black tea, Assam, lemon tea, Thai coffee, espresso, smoothies, and fresh-brewed bottled Thai tea ฿60 · set of 4 ฿265',
+  branches: [
+    { name: 'Ratchada 6 — Noble Bldg 1',
+      desc: 'Our first branch and birthplace — from a condo room to a real storefront at Noble Ratchada 6, Building 1. Delivery available.',
+      hours: 'Open from 10:00',
+      links: [ { label: 'Order on LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/2600063AD/order' } ] },
+    { name: 'Phetchaburi 5 — Phaya Thai',
+      desc: '296/22 Soi Phetchaburi 5, minutes from BTS Phaya Thai. A warm orange-and-white café with comfy seats, open late.',
+      hours: 'Thai tea café · open late',
+      links: [ { label: 'Order on LINE MAN', url: 'https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5' } ] },
+    { name: 'Central Ladprao — 4th Floor',
+      desc: 'Our big step into the mall: 4th floor, Plaza zone (opposite Gup Khao Gup Pla). Drop by after shopping.',
+      hours: 'Daily 10:00 – 21:00',
+      links: [ { label: 'Order on LINE MAN', url: 'https://www.wongnai.com/delivery/businesses/3394672Bz/order' } ] },
+  ],
+},
+
+/* ═══════════════ 🇨🇳 中文 ═══════════════ */
+zh: {
+  stats: [
+    { value: 19,  label: '岁 — 创始人年龄' },
+    { value: 3,   label: '曼谷门店' },
+    { value: 4.9, label: '平均评分', decimal: 1 },
+    { value: 898, label: '真实顾客评价', suffix: '+' },
+  ],
+  timeline: [
+    { tag: 'Chapter 01', title: '一切从拉差达6巷的公寓开始',
+      text: '19岁的店主在拉差达6巷 (Ratchada 6) 的公寓里开始试做泰式奶茶，自己喝、分给朋友尝，一次次调整配方，直到味道"对了"。' },
+    { tag: 'Chapter 02', title: '口口相传',
+      text: '喝过的朋友开始转介绍，最早的订单都来自熟人，然后圈子越滚越大 — 一分钱广告都没投过。' },
+    { tag: 'Chapter 03', title: '第一家店 — 拉差达6',
+      text: '从公寓走进 Noble Ratchada 6 一号楼的真正店面，这里是 ChaChan 的起点，至今仍在营业。' },
+    { tag: 'Chapter 04', title: '第二家店 — 碧武里5巷',
+      text: '距 BTS Phaya Thai 站步行几分钟，橙白色调的温馨小店，可以久坐，营业到深夜。' },
+    { tag: 'Chapter 05', title: '第三家店 — 尚泰拉抛',
+      text: '首次进驻大商场：尚泰拉抛 (Central Ladprao) 4楼 Plaza 区，让更多人喝到这杯最爱。' },
+    { tag: 'Next Chapter', title: '先品质，后加盟',
+      text: '下一步：先把品牌和每一杯口味的稳定性做扎实，再考虑开放加盟。' },
+  ],
+  menu: [
+    { tag: 'Signature', name: '招牌泰式奶茶（浓）', price: '฿70',
+      desc: '本店招牌。茶味浓郁香醇，甜度与奶香恰到好处 — 让人天天回购的那一杯。' },
+    { tag: 'Must Try', name: '泰茶可可（浓）', price: '฿75',
+      desc: '意想不到的组合：浓泰茶遇上香醇可可，粉丝口口相传的隐藏菜单。' },
+    { tag: 'Healthy', name: '燕麦奶泰茶 0%糖', price: '฿75',
+      desc: '不加炼乳、不加植脂末，只用燕麦奶，茶香十足，天天喝也无负担。' },
+    { tag: 'Classic', name: '茉莉奶茶', price: '฿65',
+      desc: '茉莉花香清晰，奶香柔滑，喜欢清爽口味的必点。' },
+    { tag: 'Matcha', name: '抹茶拿铁', price: '฿80',
+      desc: '色泽浓绿、鲜味十足，另有 0% 糖纯抹茶可选。' },
+    { tag: 'Frappe', name: '泰茶奥利奥冰沙', price: '฿85',
+      desc: '浓泰茶与奥利奥碎完美融合，绵密香甜，甜品控的最爱。' },
+  ],
+  menuNote: '还有 20 多款饮品 — 红茶、阿萨姆、柠檬茶、泰式咖啡、意式咖啡、冰沙，现泡瓶装泰茶 ฿60 · 4杯套装 ฿265',
+  branches: [
+    { name: '拉差达6店 — Noble 1号楼',
+      desc: '第一家店、品牌起点 — 从公寓小房间到 Noble Ratchada 6 一号楼的真正店面，支持外卖到家。',
+      hours: '10:00 开始营业',
+      links: [ { label: 'LINE MAN 下单', url: 'https://www.wongnai.com/delivery/businesses/2600063AD/order' } ] },
+    { name: '碧武里5巷店 — 近 BTS Phaya Thai',
+      desc: '296/22 碧武里5巷，从 BTS Phaya Thai 步行几分钟，橙白色温馨小店，营业到深夜。',
+      hours: '泰茶咖啡厅 · 营业到深夜',
+      links: [ { label: 'LINE MAN 下单', url: 'https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5' } ] },
+    { name: '尚泰拉抛店 — 4楼',
+      desc: '进驻大商场的重要一步：4楼 Plaza 区（Gup Khao Gup Pla 餐厅对面），逛街累了来一杯。',
+      hours: '每天 10:00 – 21:00',
+      links: [ { label: 'LINE MAN 下单', url: 'https://www.wongnai.com/delivery/businesses/3394672Bz/order' } ] },
+  ],
+},
 
 };
