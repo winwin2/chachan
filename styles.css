@@ -343,3 +343,5 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
   .nav-cta{display:none}
   .nav-right{gap:10px}
 }
+/* ชื่อแบรนด์ ChaChan ต้องติดกันเป็นคำเดียว */
+.logo-word{font-weight:800;white-space:nowrap}
