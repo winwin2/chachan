@@ -14,7 +14,7 @@ const CONTENT_ALL = {
 /* ═══════════════ 🇹🇭 ภาษาไทย ═══════════════ */
 th: {
   stats: [
-    { value: 19,  label: 'ปี — อายุผู้ก่อตั้ง' },
+    { value: 2023, label: 'SINCE' },
     { value: 3,   label: 'สาขาทั่วกรุงเทพฯ' },
     { value: 4.9, label: 'คะแนนรีวิวเฉลี่ย', decimal: 1 },
     { value: 898, label: 'รีวิวจากลูกค้าจริง', suffix: '+' },
@@ -38,16 +38,16 @@ th: {
       desc: 'ตัวชูโรงของร้าน ชาไทยรสเข้มหอมละมุน สมดุลหวาน-มันกำลังดี แก้วที่ทำให้คนกลับมาซ้ำทุกวัน' },
     { tag: 'Must Try', name: 'ชาไทยโกโก้ (เข้มข้น)', price: '฿75',
       desc: 'ส่วนผสมที่ไม่น่าเข้ากันแต่ลงตัวสุด ๆ ชาไทยเข้ม ๆ เจอโกโก้หอมขม กลายเป็นเมนูลับที่แฟนคลับบอกต่อ' },
-    { tag: 'Healthy', name: 'ชาไทยนมโอ๊ต 0% น้ำตาล', price: '฿75',
-      desc: 'ไม่มีนมข้น ไม่มีครีมเทียม ใช้นมโอ๊ตล้วน หอมชาเต็ม ๆ ดื่มได้ทุกวันแบบสบายใจ' },
+    { tag: 'Healthy', name: 'ชาไทยนมโอ๊ต', price: '฿75',
+      desc: 'ไม่มีนมข้น ไม่มีครีมเทียม ใช้นมโอ๊ตล้วน หอมชาเต็ม ๆ เลือกน้ำตาล 0% หรือเปลี่ยนเป็นนมอัลมอนด์ได้' },
     { tag: 'Classic', name: 'ชานมมะลิ', price: '฿65',
       desc: 'ชามะลิหอมละมุนผสมนมเนียนนุ่ม กลิ่นดอกมะลิชัดเจน สายซอฟต์ต้องลอง' },
     { tag: 'Matcha', name: 'มัทฉะลาเต้', price: '฿80',
-      desc: 'มัทฉะเข้มสีสวย รสอูมามิชัด สำหรับสายเขียวโดยเฉพาะ มีแบบ Pure Matcha 0% น้ำตาลด้วย' },
+      desc: 'มัทฉะเข้มสีสวย รสอูมามิชัด สำหรับสายเขียวโดยเฉพาะ มีแบบเพียวมัทฉะ น้ำตาล 0% ด้วย' },
     { tag: 'Frappe', name: 'ชาไทยโอรีโอ้ปั่น', price: '฿85',
       desc: 'ชาไทยเข้มข้นปั่นเนียนกับโอรีโอ้กรุบ ๆ หวานมันเต็มคำ แก้วโปรดของสายของหวาน' },
   ],
-  menuNote: 'มีอีกกว่า 20 เมนู — ชาดำ ชาอัสสัม ชามะนาว กาแฟไทย เอสเพรสโซ่ สมูทตี้ และชาไทยขวดชงสด ฿60 · เซ็ต 4 แก้ว ฿265',
+  menuNote: 'มีอีกกว่า 20 เมนู — ชาดำ ชาอัสสัม ชามะนาว กาแฟไทย เอสเพรสโซ่ สมูทตี้ และชาไทยขวด ฿60 · เซ็ต 4 แก้ว ฿265',
   branches: [
     { name: 'สาขารัชดา 6 — Noble ตึก 1',
       desc: 'สาขาแรกและจุดกำเนิดของเรา จากห้องคอนโดสู่หน้าร้านจริงในโครงการ Noble รัชดา 6 ตึก 1 สั่งเดลิเวอรีถึงบ้านได้เลย',
@@ -67,7 +67,7 @@ th: {
 /* ═══════════════ 🇬🇧 English ═══════════════ */
 en: {
   stats: [
-    { value: 19,  label: "Founder's age" },
+    { value: 2023, label: 'SINCE' },
     { value: 3,   label: 'Branches in Bangkok' },
     { value: 4.9, label: 'Average rating', decimal: 1 },
     { value: 898, label: 'Real customer reviews', suffix: '+' },
@@ -91,8 +91,8 @@ en: {
       desc: 'Our star. Bold, fragrant Thai tea with the perfect balance of sweet and creamy — the glass people come back for every day.' },
     { tag: 'Must Try', name: 'Thai Tea Cocoa (Strong)', price: '฿75',
       desc: 'An unlikely duo that just works: bold Thai tea meets rich cocoa. The secret menu fans keep telling each other about.' },
-    { tag: 'Healthy', name: 'Oat Milk Thai Tea, 0% Sugar', price: '฿75',
-      desc: 'No condensed milk, no creamer — just oat milk and full-bodied tea. Guilt-free, every single day.' },
+    { tag: 'Healthy', name: 'Oat Milk Thai Tea', price: '฿75',
+      desc: 'No condensed milk, no creamer — just oat milk and full-bodied tea. Choose 0% sugar or swap to almond milk.' },
     { tag: 'Classic', name: 'Jasmine Milk Tea', price: '฿65',
       desc: 'Silky milk tea with a clear jasmine aroma. For those who like it soft and fragrant.' },
     { tag: 'Matcha', name: 'Matcha Latte', price: '฿80',
@@ -100,7 +100,7 @@ en: {
     { tag: 'Frappe', name: 'Thai Tea Oreo Frappe', price: '฿85',
       desc: "Bold Thai tea blended smooth with crunchy Oreo. The dessert lover's favorite." },
   ],
-  menuNote: '20+ more drinks — black tea, Assam, lemon tea, Thai coffee, espresso, smoothies, and fresh-brewed bottled Thai tea ฿60 · set of 4 ฿265',
+  menuNote: '20+ more drinks — black tea, Assam, lemon tea, Thai coffee, espresso, smoothies, and bottled Thai tea ฿60 · set of 4 ฿265',
   branches: [
     { name: 'Ratchada 6 — Noble Bldg 1',
       desc: 'Our first branch and birthplace — from a condo room to a real storefront at Noble Ratchada 6, Building 1. Delivery available.',
@@ -120,7 +120,7 @@ en: {
 /* ═══════════════ 🇨🇳 中文 ═══════════════ */
 zh: {
   stats: [
-    { value: 19,  label: '岁 — 创始人年龄' },
+    { value: 2023, label: 'SINCE' },
     { value: 3,   label: '曼谷门店' },
     { value: 4.9, label: '平均评分', decimal: 1 },
     { value: 898, label: '真实顾客评价', suffix: '+' },
@@ -144,8 +144,8 @@ zh: {
       desc: '本店招牌。茶味浓郁香醇，甜度与奶香恰到好处 — 让人天天回购的那一杯。' },
     { tag: 'Must Try', name: '泰茶可可（浓）', price: '฿75',
       desc: '意想不到的组合：浓泰茶遇上香醇可可，粉丝口口相传的隐藏菜单。' },
-    { tag: 'Healthy', name: '燕麦奶泰茶 0%糖', price: '฿75',
-      desc: '不加炼乳、不加植脂末，只用燕麦奶，茶香十足，天天喝也无负担。' },
+    { tag: 'Healthy', name: '燕麦奶泰茶', price: '฿75',
+      desc: '不加炼乳、不加植脂末，只用燕麦奶，茶香十足。可选 0% 糖，也可换成杏仁奶。' },
     { tag: 'Classic', name: '茉莉奶茶', price: '฿65',
       desc: '茉莉花香清晰，奶香柔滑，喜欢清爽口味的必点。' },
     { tag: 'Matcha', name: '抹茶拿铁', price: '฿80',
@@ -153,7 +153,7 @@ zh: {
     { tag: 'Frappe', name: '泰茶奥利奥冰沙', price: '฿85',
       desc: '浓泰茶与奥利奥碎完美融合，绵密香甜，甜品控的最爱。' },
   ],
-  menuNote: '还有 20 多款饮品 — 红茶、阿萨姆、柠檬茶、泰式咖啡、意式咖啡、冰沙，现泡瓶装泰茶 ฿60 · 4杯套装 ฿265',
+  menuNote: '还有 20 多款饮品 — 红茶、阿萨姆、柠檬茶、泰式咖啡、意式咖啡、冰沙，瓶装泰茶 ฿60 · 4杯套装 ฿265',
   branches: [
     { name: '拉差达6店 — Noble 1号楼',
       desc: '第一家店、品牌起点 — 从公寓小房间到 Noble Ratchada 6 一号楼的真正店面，支持外卖到家。',
