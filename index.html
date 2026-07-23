@@ -17,6 +17,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="ChaChan ชาฉัน — ชาไทยเข้มข้น ชงด้วยหัวใจ">
 <meta property="og:description" content="ร้านชาไทย 4.9 ดาว จากห้องคอนโดสู่ 3 สาขาทั่วกรุงเทพฯ ชงสดทุกแก้ว สั่ง LINE MAN ได้เลย">
+<meta property="og:image" content="https://chachan.tea/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="th_TH">
 <meta property="og:site_name" content="ChaChan ชาฉัน">
 <!-- Structured Data: ให้ Google รู้จักร้าน + 3 สาขา (โผล่ใน Google Maps / ผลค้นหาแบบการ์ดร้าน) -->
@@ -47,6 +51,10 @@
   ]
 }
 </script>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="img/favicon-512.png">
+<link rel="apple-touch-icon" href="img/favicon-180.png">
+<meta name="theme-color" content="#F58A3C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800;900&family=Anuphan:wght@400;500;600&family=Chonburi&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
@@ -91,14 +99,7 @@
 
 <nav id="nav">
   <a class="logo" href="#hero">
-    <svg viewBox="0 0 40 40">
-      <path d="M9 8 L31 8 L28.5 33 Q28.3 36 25 36 L15 36 Q11.7 36 11.5 33 Z" fill="#F58A3C" stroke="#47261A" stroke-width="2.6" stroke-linejoin="round"/>
-      <path d="M10 16 L30 16" stroke="#47261A" stroke-width="2.6" stroke-linecap="round"/>
-      <path d="M23 8 L26 3" stroke="#47261A" stroke-width="2.6" stroke-linecap="round"/>
-      <circle cx="16.5" cy="24" r="1.7" fill="#47261A"/>
-      <circle cx="23.5" cy="24" r="1.7" fill="#47261A"/>
-      <path d="M17.5 28 Q20 30.4 22.5 28" stroke="#47261A" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-    </svg>
+    <img class="mark" src="img/logo-mark.png" alt="ChaChan ชาฉัน" width="493" height="728">
     <b class="logo-word">Cha<span>Chan</span></b> <small>ชาฉัน · Thai Tea</small>
   </a>
   <ul class="nav-links">
@@ -359,6 +360,10 @@
       <svg viewBox="0 0 24 24"><use href="#i-cup" color="#D96A1F"/></svg>
       <span id="menu-note-text"></span>
     </p>
+
+    <div class="menu-more reveal">
+      <a class="btn orange" href="menu.html">ดูเมนูทั้งหมด</a>
+    </div>
   </div>
 </section>
 
@@ -377,6 +382,17 @@
     </div>
   </div>
 </section>
+
+<!-- ================= GALLERY ================= -->
+<div class="gallery">
+  <div class="gallery-head">
+    <div class="sec-eyebrow">Gallery · แกลเลอรี</div>
+    <h2 class="sec-title">เมนูอื่น ๆ ที่<em>น่าลอง</em></h2>
+    <p style="color:var(--muted);font-weight:500;margin-top:16px">ยังมีอีกหลายแก้วที่รอให้คุณมาชิม — เลื่อนดูได้เลย</p>
+  </div>
+  <!-- ✏️ รูปในแถบนี้: แก้ได้ที่ไฟล์ content.js (ส่วน GALLERY) -->
+  <div class="gal-track"></div>
+</div>
 
 <!-- ================= CTA + FOOTER ================= -->
 <section id="contact">

@@ -19,4 +19,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/"/>
   </url>
+  <url>
+    <loc>https://chachan.tea/menu.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/menu.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.tea/en/menu.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/menu.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.tea/zh/menu.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.tea/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.tea/en/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.tea/zh/menu.html"/>
+  </url>
 </urlset>

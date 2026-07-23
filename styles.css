@@ -345,3 +345,70 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
 }
 /* ชื่อแบรนด์ ChaChan ต้องติดกันเป็นคำเดียว */
 .logo-word{font-weight:800;white-space:nowrap}
+
+/* ══════════════ 📸 รูปสินค้าจริง ══════════════ */
+/* รูปในการ์ดเมนูหน้าแรก */
+.menu-card .shot{
+  display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;
+  border:3px solid var(--ink);border-radius:18px;background:var(--paper);
+  margin-bottom:18px;box-shadow:4px 4px 0 var(--ink);
+  transition:transform .3s
+}
+.menu-card:hover .shot{transform:rotate(-1.2deg) scale(1.02)}
+.menu-card:hover .cup-mini{opacity:0}
+
+/* โลโก้จริงบนแถบเมนู */
+.logo img.mark{width:34px;height:auto;display:block;flex:none}
+@media(max-width:480px){.logo img.mark{width:28px}}
+
+/* ปุ่มดูเมนูทั้งหมด */
+.menu-more{display:flex;justify-content:center;margin-top:46px}
+
+/* ══════════════ 📋 หน้าเมนูทั้งหมด ══════════════ */
+.page-head{padding:150px 5vw 10px;text-align:center;position:relative}
+.page-head .sec-title{margin-top:6px}
+.page-head p{color:var(--muted);font-weight:500;font-size:16px;margin-top:18px;line-height:1.9}
+.cat-block{padding:0;margin-bottom:64px}   /* ทับ padding 110px ของ section ทั่วไป */
+.cat-title{display:flex;align-items:center;gap:18px;margin-bottom:32px}
+.cat-title h2{font-family:'Prompt',sans-serif;font-weight:800;font-size:clamp(24px,3vw,36px);white-space:nowrap}
+.cat-title::after{content:"";flex:1;height:3px;background:var(--ink);border-radius:3px;opacity:.18}
+.cat-title .count{font-family:'Unbounded',sans-serif;font-size:12px;font-weight:600;color:#fff;background:var(--tea);
+  border:2.5px solid var(--ink);border-radius:100px;padding:5px 13px;box-shadow:3px 3px 0 var(--ink)}
+.dish-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:1040px){.dish-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.dish-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+.dish{background:var(--paper);border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);
+  padding:14px;transition:.22s;display:flex;flex-direction:column}
+.dish:hover{transform:translateY(-6px) rotate(-.8deg);box-shadow:9px 11px 0 var(--ink)}
+.dish .shot{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px;background:var(--bg2)}
+.dish .ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1/1;border-radius:14px;background:var(--bg2)}
+.dish .ph svg{width:44%;height:44%;opacity:.35}
+.dish .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:14px;padding:0 4px 4px}
+.dish h3{font-family:'Prompt',sans-serif;font-weight:700;font-size:15.5px;line-height:1.4}
+.dish .price{font-family:'Unbounded',sans-serif;font-weight:800;font-size:15px;color:var(--tea-deep);white-space:nowrap}
+@media(max-width:760px){
+  .page-head{padding:120px 6vw 40px}
+  .dish h3{font-size:14px}.dish .price{font-size:13.5px}
+  .cat-block{margin-bottom:52px}
+}
+
+
+/* ══════════════ 🖼️ แถบแกลเลอรีรูปเลื่อนอัตโนมัติ ══════════════ */
+.gallery{padding:0;overflow:hidden;position:relative;background:var(--bg2);
+  border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.gallery-head{text-align:center;padding:70px 5vw 34px}
+.gal-track{display:flex;gap:20px;width:max-content;padding:0 0 60px;animation:galslide 60s linear infinite}
+.gallery:hover .gal-track{animation-play-state:paused}
+@keyframes galslide{to{transform:translateX(-50%)}}
+.gal-item{width:clamp(190px,20vw,260px);flex:none;background:var(--paper);
+  border:3px solid var(--ink);border-radius:22px;box-shadow:6px 6px 0 var(--ink);padding:12px;
+  transition:transform .25s}
+.gal-item:nth-child(odd){transform:rotate(-1.4deg)}
+.gal-item:nth-child(even){transform:rotate(1.4deg)}
+.gal-item:hover{transform:rotate(0) translateY(-8px)}
+.gal-item img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:14px}
+@media(max-width:640px){
+  .gallery-head{padding:52px 6vw 26px}
+  .gal-track{gap:14px;padding-bottom:44px}
+  .gal-item{width:158px;padding:9px;border-radius:18px;box-shadow:5px 5px 0 var(--ink)}
+}
