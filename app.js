@@ -49,7 +49,7 @@ if (elBranch) elBranch.innerHTML = CONTENT.branches.map(b => `
     <p>${esc(b.desc)}</p>
     <span class="hours">${esc(b.hours)}</span>
     <div class="order-row">${(b.links || []).map(l => `
-      <a class="btn green small" href="${esc(l.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>${esc(l.label)}</a>`).join('')}
+      <a class="btn small ${esc(l.brand || 'lineman')}" href="${esc(l.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><use href="#i-scooter" color="#fff"/></svg>${esc(l.label)}</a>`).join('')}
     </div>
   </div>`).join('');
 
@@ -139,28 +139,13 @@ if (glass && hero) hero.addEventListener('mousemove', e => {
   glass.style.translate = `${x}px ${y}px`;
 });
 
-/* ───────── เมนูแฮมเบอร์เกอร์บนมือถือ ───────── */
-const burger    = document.querySelector('.nav-burger');
-const navLinks  = document.querySelector('.nav-links');
-const navRight  = document.querySelector('.nav-right');
-const langSwitch= document.querySelector('.lang-switch');
-const navCta    = document.querySelector('.nav-cta');
-
+/* ───────── เมนูแฮมเบอร์เกอร์บนมือถือ (คุมเฉพาะลิงก์เมนู — ปุ่มภาษา/สั่งเลยอยู่บนแถบตลอด) ───────── */
+const burger   = document.querySelector('.nav-burger');
+const navLinks = document.querySelector('.nav-links');
 if (burger && nav) {
   burger.addEventListener('click', () => nav.classList.toggle('menu-open'));
-  // ปิดเมนูเมื่อคลิกลิงก์ใด ๆ ในเมนู (ใช้ delegation ครอบคลุมปุ่มที่ย้ายเข้ามาด้วย)
   navLinks.addEventListener('click', e => { if (e.target.closest('a')) nav.classList.remove('menu-open'); });
   window.addEventListener('scroll', () => nav.classList.remove('menu-open'), { passive: true });
-
-  // มือถือ: ย้ายปุ่มภาษา + สั่งเลย เข้าไปในเมนู dropdown · เดสก์ท็อป: ย้ายกลับแถบบน
-  const mq = window.matchMedia('(max-width:760px)');
-  const placeNav = m => {
-    if (!langSwitch || !navCta) return;
-    if (m.matches) { navLinks.appendChild(langSwitch); navLinks.appendChild(navCta); }
-    else { navRight.appendChild(langSwitch); navRight.appendChild(navCta); }
-  };
-  placeNav(mq);
-  mq.addEventListener('change', placeNav);
 }
 
 

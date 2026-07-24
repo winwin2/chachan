@@ -288,9 +288,9 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
 .nav-burger:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}
 .nav-burger svg{pointer-events:none}
 @media(max-width:760px){
-  .nav-burger{display:flex}
-  /* บนแถบมือถือให้เหลือแค่ โลโก้ + hamburger — ซ่อนปุ่มภาษา/สั่งเลย (JS ย้ายเข้าเมนู) */
-  .nav-right > .lang-switch, .nav-right > .nav-cta{display:none}
+  .nav-burger{display:flex;order:3}          /* hamburger ขวาสุด (คุมเฉพาะลิงก์เมนู) */
+  .lang-switch{order:1}
+  .nav-cta{order:2}
   nav.menu-open .nav-links{
     display:flex;flex-direction:column;gap:4px;list-style:none;
     position:absolute;top:calc(100% + 8px);left:14px;right:14px;
@@ -300,17 +300,22 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
   nav.menu-open .nav-links li a{display:block;padding:12px 14px;border-radius:12px;font-size:16px}
   nav.menu-open .nav-links li a:hover{background:var(--bg)}
   nav.menu-open .nav-links a::after{display:none}
-  /* ปุ่มภาษาในเมนู: แถวเดียว 3 ปุ่มเท่ากัน */
-  nav.menu-open .nav-links .lang-switch{display:flex;gap:8px;margin-top:8px;padding-top:12px;border-top:2px dashed rgba(71,38,26,.25)}
-  nav.menu-open .nav-links .lang-switch a{flex:1;text-align:center;padding:11px 0;font-size:14px}
-  /* ปุ่มสั่งเลยในเมนู: เต็มความกว้าง */
-  nav.menu-open .nav-links .nav-cta{display:block;text-align:center;margin-top:10px;padding:14px;font-size:16px}
   nav{background:rgba(255,244,226,.92);backdrop-filter:blur(14px);border-bottom:2.5px solid var(--ink);padding:12px 4vw}
 }
-@media(max-width:480px){
+/* มือถือ: บีบทุกอย่างบนแถบให้พอดี — ปุ่มภาษา + สั่งเลย โชว์ชัดเจน ไม่เบียด/ไม่ตกบรรทัด */
+@media(max-width:600px){
   .logo small{display:none}
-  .logo{font-size:19px}
-  .logo svg{width:26px;height:26px}
+  .nav-right{gap:8px}
+  .lang-switch{gap:5px}
+  .lang-switch a{padding:6px 9px;font-size:11px}
+  .nav-cta{white-space:nowrap;padding:9px 15px;font-size:12.5px}
+  .nav-burger{width:38px;height:38px}
+}
+@media(max-width:420px){
+  .logo-word{display:none}                   /* จอแคบมาก: เหลือแค่ไอคอนแก้ว */
+  .nav-right{gap:6px}
+  .lang-switch a{padding:6px 7px}
+  .nav-cta{padding:9px 13px}
 }
 
 /* จอเล็ก: ลดความแน่น + จัด doodle ไม่ให้ทับเนื้อหา */
@@ -414,3 +419,8 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
   .gal-track{gap:14px;padding-bottom:44px}
   .gal-item{width:158px;padding:9px;border-radius:18px;box-shadow:5px 5px 0 var(--ink)}
 }
+
+/* ══════════════ ปุ่มสั่งแยกสีตามแบรนด์ ══════════════ */
+.btn.lineman{background:#06C755;color:#fff}   /* LINE MAN เขียว LINE */
+.btn.grab{background:#00B14F;color:#fff}       /* Grab เขียว Grab */
+.btn.shopee{background:#EE4D2D;color:#fff}     /* Shopee ส้มแดง */
