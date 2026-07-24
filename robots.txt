@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://chachan.tea/sitemap.xml
+Sitemap: https://chachan.in.th/sitemap.xml

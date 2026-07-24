@@ -101,7 +101,7 @@
 ## 🌐 ขั้นต่อไป: เอาเว็บขึ้นออนไลน์ (จำเป็นสำหรับ SEO)
 ตอนนี้เว็บอยู่แค่ในเครื่อง คนอื่น (และ Google) ยังมองไม่เห็น ต้องทำ 3 อย่าง:
 
-1. **ซื้อโดเมน** — แนะนำ `chachan.tea` / `chachanthaitea.com` (~350-600 บาท/ปี ที่ Namecheap, GoDaddy หรือ z.com)
+1. **ซื้อโดเมน** — แนะนำ `chachan.in.th` / `chachanthaitea.com` (~350-600 บาท/ปี ที่ Namecheap, GoDaddy หรือ z.com)
 2. **Deploy ฟรี** — ทางที่ง่ายที่สุด 2 ทาง:
    - **Netlify Drop**: เข้า [app.netlify.com/drop](https://app.netlify.com/drop) → ลากโฟลเดอร์นี้ไปวาง → ได้เว็บออนไลน์ใน 30 วินาที (ฟรี)
    - **GitHub Pages / Vercel**: push โฟลเดอร์นี้ขึ้น GitHub แล้วเชื่อม Vercel — แก้ไฟล์แล้ว push จะอัปเดตเว็บอัตโนมัติ (Claude ช่วย setup ให้ได้)
