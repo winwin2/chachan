@@ -140,12 +140,27 @@ if (glass && hero) hero.addEventListener('mousemove', e => {
 });
 
 /* ───────── เมนูแฮมเบอร์เกอร์บนมือถือ ───────── */
-const burger = document.querySelector('.nav-burger');
+const burger    = document.querySelector('.nav-burger');
+const navLinks  = document.querySelector('.nav-links');
+const navRight  = document.querySelector('.nav-right');
+const langSwitch= document.querySelector('.lang-switch');
+const navCta    = document.querySelector('.nav-cta');
+
 if (burger && nav) {
   burger.addEventListener('click', () => nav.classList.toggle('menu-open'));
-  document.querySelectorAll('.nav-links a').forEach(a =>
-    a.addEventListener('click', () => nav.classList.remove('menu-open')));
+  // ปิดเมนูเมื่อคลิกลิงก์ใด ๆ ในเมนู (ใช้ delegation ครอบคลุมปุ่มที่ย้ายเข้ามาด้วย)
+  navLinks.addEventListener('click', e => { if (e.target.closest('a')) nav.classList.remove('menu-open'); });
   window.addEventListener('scroll', () => nav.classList.remove('menu-open'), { passive: true });
+
+  // มือถือ: ย้ายปุ่มภาษา + สั่งเลย เข้าไปในเมนู dropdown · เดสก์ท็อป: ย้ายกลับแถบบน
+  const mq = window.matchMedia('(max-width:760px)');
+  const placeNav = m => {
+    if (!langSwitch || !navCta) return;
+    if (m.matches) { navLinks.appendChild(langSwitch); navLinks.appendChild(navCta); }
+    else { navRight.appendChild(langSwitch); navRight.appendChild(navCta); }
+  };
+  placeNav(mq);
+  mq.addEventListener('change', placeNav);
 }
 
 

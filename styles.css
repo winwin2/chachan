@@ -289,15 +289,22 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
 .nav-burger svg{pointer-events:none}
 @media(max-width:760px){
   .nav-burger{display:flex}
+  /* บนแถบมือถือให้เหลือแค่ โลโก้ + hamburger — ซ่อนปุ่มภาษา/สั่งเลย (JS ย้ายเข้าเมนู) */
+  .nav-right > .lang-switch, .nav-right > .nav-cta{display:none}
   nav.menu-open .nav-links{
     display:flex;flex-direction:column;gap:4px;list-style:none;
     position:absolute;top:calc(100% + 8px);left:14px;right:14px;
     background:var(--paper);border:3px solid var(--ink);border-radius:20px;
     box-shadow:6px 6px 0 var(--ink);padding:12px;z-index:7001;
   }
-  nav.menu-open .nav-links a{display:block;padding:12px 14px;border-radius:12px;font-size:16px}
-  nav.menu-open .nav-links a:hover{background:var(--bg)}
+  nav.menu-open .nav-links li a{display:block;padding:12px 14px;border-radius:12px;font-size:16px}
+  nav.menu-open .nav-links li a:hover{background:var(--bg)}
   nav.menu-open .nav-links a::after{display:none}
+  /* ปุ่มภาษาในเมนู: แถวเดียว 3 ปุ่มเท่ากัน */
+  nav.menu-open .nav-links .lang-switch{display:flex;gap:8px;margin-top:8px;padding-top:12px;border-top:2px dashed rgba(71,38,26,.25)}
+  nav.menu-open .nav-links .lang-switch a{flex:1;text-align:center;padding:11px 0;font-size:14px}
+  /* ปุ่มสั่งเลยในเมนู: เต็มความกว้าง */
+  nav.menu-open .nav-links .nav-cta{display:block;text-align:center;margin-top:10px;padding:14px;font-size:16px}
   nav{background:rgba(255,244,226,.92);backdrop-filter:blur(14px);border-bottom:2.5px solid var(--ink);padding:12px 4vw}
 }
 @media(max-width:480px){
@@ -337,11 +344,6 @@ footer{padding:70px 5vw 40px;display:flex;flex-direction:column;gap:36px}
   .center-note{flex-direction:column;gap:10px}
   footer{padding:50px 5vw 28px;gap:26px}
   .foot-row{flex-direction:column;text-align:center;gap:14px}
-}
-/* จอแคบมาก: ซ่อนปุ่มสั่งใน nav (มีปุ่มสั่งในหน้าอยู่แล้ว) กันเบียดกัน */
-@media(max-width:430px){
-  .nav-cta{display:none}
-  .nav-right{gap:10px}
 }
 /* ชื่อแบรนด์ ChaChan ต้องติดกันเป็นคำเดียว */
 .logo-word{font-weight:800;white-space:nowrap}
