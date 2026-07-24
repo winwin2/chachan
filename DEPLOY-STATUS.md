@@ -10,29 +10,14 @@
 - ทดสอบครบทุกหน้า (ไทย/EN/จีน + เมนู + รูป + sitemap) ตอบ 200 ทั้งหมด
 - เพิ่มโดเมน `chachan.in.th` + `www.chachan.in.th` เข้าโปรเจกต์ Vercel แล้ว
 
-## ⚠️ เหลืออีกขั้นเดียว: ตั้ง DNS ที่ Z.com (คุณต้องทำเอง)
+## ✅ DNS + SSL เสร็จแล้ว (24 ก.ค. 2026)
+- A record `@` → `76.76.21.21` ✓ ชี้ถูก
+- CNAME `www` → `cname.vercel-dns.com` ✓ ชี้ถูก
+- SSL (Let's Encrypt) ออกแล้ว ✓ ต่ออายุอัตโนมัติ (หมดอายุ 22 ต.ค. 2026 → Vercel ต่อให้เอง)
+- http → https redirect (308) ✓
+- **🌐 เว็บเปิดได้แล้วที่ https://chachan.in.th — ทุกหน้า/ทุกภาษาตอบ 200**
 
-โดเมน chachan.in.th จดที่ **Z.com** — Claude เข้า console ไม่ได้ ต้องล็อกอินตั้งเอง
-
-### ขั้นตอน (ใช้เวลา ~5 นาที + รอ DNS 5 นาที–2 ชม.)
-1. เข้า [console.cloud.z.com](https://console.cloud.z.com) ล็อกอิน
-2. ไปที่ **DNS** ของโดเมน chachan.in.th
-3. เพิ่ม/แก้ 2 record นี้:
-
-| Type | Host/Name | Value | หมายเหตุ |
-|---|---|---|---|
-| **A** | `@` (หรือเว้นว่าง = โดเมนหลัก) | `76.76.21.21` | ชี้ chachan.in.th → Vercel |
-| **CNAME** | `www` | `cname.vercel-dns.com` | ชี้ www.chachan.in.th → Vercel |
-
-4. เซฟ แล้วรอ DNS อัปเดต (Z.com มักไว ~5–30 นาที)
-5. เช็กว่าใช้ได้: เปิด https://chachan.in.th — ควรเห็นเว็บ + มีกุญแจ HTTPS (Vercel ออก SSL ให้ฟรีอัตโนมัติหลัง DNS ชี้ถูก)
-
-> ถ้า Z.com มีช่อง TTL ให้ใส่ 3600 (หรือค่า default) · ถ้ามี A record เก่าชี้ที่อื่นอยู่ ให้ลบทิ้งก่อน
-
-### เสร็จแล้วบอก Claude
-พอตั้ง DNS เสร็จ บอกผมว่า "ตั้ง DNS แล้ว" เดี๋ยวผมเช็กให้ว่าชี้ถูกและ SSL ขึ้นเรียบร้อย
-
-## 📋 หลัง chachan.in.th ใช้งานได้ (ทำต่อทันที)
+## 📋 ทำต่อทันที (ดันอันดับ SEO)
 - [ ] Google Search Console → submit `https://chachan.in.th/sitemap.xml`
 - [ ] Google Business Profile 3 สาขา → ใส่ลิงก์เว็บ
 - [ ] อัปเดตลิงก์เว็บใน IG/FB/TikTok bio
