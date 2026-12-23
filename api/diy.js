@@ -19,7 +19,9 @@ async function add(req) {
   if (!again) await s.put(at, { key: b.key, nick, contact, own, at: new Date().toISOString() }); return say(200, { ok: true, no: numberOf(b.key), same: before.length + (again ? 0 : 1), again });
 }
 
-function allowed(req) { const want = process.env.DIY_PASS; return !!want && timingSafeEqual(sha(want), sha(req.headers.get("x-pass") || "")); }
+// the page sends the passcode percent-encoded, because a header cannot carry Thai letters. spaces around it, easy to paste by accident, do not count
+const clean = (s) => String(s || "").normalize("NFC").trim(), wanted = () => clean(process.env.DIY_PASS);
+function allowed(req) { let got = req.headers.get("x-pass") || ""; try { got = decodeURIComponent(got); } catch {} return !!wanted() && timingSafeEqual(sha(wanted()), sha(clean(got))); }
 const about = (key) => { const d = describe(fromKey(key)); return { key, no: numberOf(key), title: d.title, part: `${d.part} ${d.how} ${d.taste}`, reaction: d.reaction, price: d.price, points: d.points, lines: d.lines.map((x) => x[0]) }; };
 async function read(s, paths) { const out = []; for (let i = 0; i < paths.length; i += 40) out.push(...(await Promise.all(paths.slice(i, i + 40).map(async (p) => { const e = await s.get(p); return e && { ...e, id: p.split("/")[2].slice(0, -5) }; })))); return out.filter(Boolean).sort((a, b) => a.at.localeCompare(b.at)); }
 async function list(req) {
@@ -34,7 +36,7 @@ export default {
   async fetch(req) {
     try {
       if (req.method === "POST") return await add(req); if (req.method !== "GET" && req.method !== "DELETE") return no(405, "ใช้วิธีนี้ไม่ได้");
-      const ip = "shop " + (req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local"); if (!allowed(req)) { await new Promise((f) => setTimeout(f, 500)); return tooMany(ip, 8) ? no(429, "ลองรหัสหลายครั้งเกินไป รอหนึ่งนาที") : no(401, "รหัสไม่ถูกต้อง"); }
+      const ip = "shop " + (req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local"); if (!wanted()) return no(503, "ร้านยังไม่ได้ตั้งรหัส DIY_PASS ใน Vercel หรือยังไม่ได้ Redeploy"); if (!allowed(req)) { await new Promise((f) => setTimeout(f, 500)); return tooMany(ip, 8) ? no(429, "ลองรหัสหลายครั้งเกินไป รอหนึ่งนาที") : no(401, "รหัสไม่ถูกต้อง"); }
       return await (req.method === "GET" ? list(req) : remove(req));
     } catch (e) { console.error(e); return no(500, "ระบบขัดข้อง ลองใหม่อีกครั้ง"); }
   },
