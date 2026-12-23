@@ -12,7 +12,7 @@
 
 ## สาขา (ทั้งหมด 3 สาขา)
 1. **เพชรบุรี 5** — 296/22 ซ.เพชรบุรี 5 ใกล้ BTS พญาไท (คาเฟ่เปิดดึก โทนร้านส้ม-ขาว) · [หน้าร้านบน Wongnai](https://www.wongnai.com/restaurants/2769423Tj-chachan-%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2-%E0%B8%8B-%E0%B9%80%E0%B8%9E%E0%B8%8A%E0%B8%A3%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-5)
-2. **รัชดา 6** — Noble ตึก 1 (เปิด 10:00) · [สั่ง LINE MAN](https://www.wongnai.com/delivery/businesses/2600063AD/order)
+2. **หอการค้า** — 22/1 ซ.วิภาวดีรังสิต 2 หน้า ม.หอการค้าไทย ย้ายจากรัชดา 6 (เปิด 09:00–24:00) · [สั่ง LINE MAN](https://www.wongnai.com/delivery/businesses/2600063AD/order)
 3. **เซ็นทรัลลาดพร้าว ชั้น 4** — โซนพลาซ่า ตรงข้ามร้านกับข้าวกับปลา (1693 ถ.พหลโยธิน จตุจักร) เปิดทุกวัน 10:00–21:00 · [สั่ง LINE MAN](https://www.wongnai.com/delivery/businesses/3394672Bz/order)
 - Grab: ไม่พบลิงก์ร้านตรง ๆ ใช้ [ค้นหา "chachan" ใน GrabFood](https://food.grab.com/th/th/restaurants?search=chachan%20%E0%B8%8A%E0%B8%B2%E0%B8%89%E0%B8%B1%E0%B8%99)
 

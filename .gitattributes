@@ -1,0 +1,7 @@
+# ไฟล์ภาพและข้อมูลการเคลื่อนไหว ห้ามแปลงตัวขึ้นบรรทัดใหม่ ไม่งั้นไฟล์เสีย
+*.flow binary
+*.avif binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.woff2 binary

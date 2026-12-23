@@ -1,29 +1,21 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="th">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ไม่พบหน้านี้ — ChaChan ชาฉัน</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ไม่พบหน้านี้ | ชาฉัน ChaChan</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4A443C">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
-<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@600;800&family=Chonburi&display=swap" rel="stylesheet">
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#FFF4E2;color:#47261A;font-family:'Prompt',sans-serif;min-height:100vh;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:40px;text-align:center;
-  background-image:radial-gradient(rgba(71,38,26,.05) 1.5px,transparent 1.5px);background-size:26px 26px}
-img{width:120px}
-h1{font-family:'Chonburi';font-size:clamp(48px,10vw,90px);color:#F58A3C}
-p{font-size:18px;color:rgba(71,38,26,.7);max-width:400px;line-height:1.7}
-a{display:inline-flex;align-items:center;gap:10px;background:#F58A3C;color:#fff;text-decoration:none;
-  font-weight:700;font-size:16px;padding:14px 30px;border:3px solid #47261A;border-radius:100px;box-shadow:5px 5px 0 #47261A;transition:.15s}
-a:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 #47261A}
-a:active{transform:translate(3px,3px);box-shadow:0 0 0 #47261A}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Fahkwang:wght@600&family=Anuphan:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/film/style.css">
+<script>document.documentElement.className = innerWidth / innerHeight > 1.18 ? "js" : "js tall";</script>
 </head>
 <body>
-  <img src="/img/logo-mark.png" alt="ChaChan">
-  <h1>404</h1>
-  <p>อุ๊ปส์! ไม่พบหน้าที่คุณกำลังหา<br>แต่ชาไทยเย็น ๆ ยังรออยู่ที่หน้าแรกนะ</p>
-  <a href="/">กลับหน้าแรก</a>
+<header><a class="logo" href="/" aria-label="ชาฉัน หน้าแรก"></a></header>
+<main class="stage">
+  <picture class="poster"><source media="(min-aspect-ratio:118/100)" srcset="/film/s/L/menu1.webp"><source media="(min-aspect-ratio:68/100)" srcset="/film/s/S/menu1.webp"><img src="/film/s/P/menu1.webp" alt=""></picture>
+  <div class="card" style="--t:1;pointer-events:auto"><h1>ไม่พบหน้านี้</h1><p>ลิงก์อาจเก่าแล้ว หรือพิมพ์ผิดไปนิดเดียว</p><p lang="en">This page doesn’t exist.</p><p lang="zh">找不到这个页面。</p><p class="go"><a class="more" href="/">หน้าแรก</a><a class="whole" href="/menu.html">เมนูทั้งหมด</a></p></div>
+</main>
 </body>
 </html>

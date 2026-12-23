@@ -6,35 +6,167 @@
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/"/>
   </url>
   <url>
     <loc>https://chachan.in.th/en/</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/"/>
   </url>
   <url>
     <loc>https://chachan.in.th/zh/</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/thai-tea.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/thai-tea.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/thai-tea.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/thai-tea.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/thai-tea.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/thai-tea.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/thai-tea.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/cocoa.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/cocoa.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/cocoa.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/cocoa.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/cocoa.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/cocoa.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/cocoa.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/oat-milk.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oat-milk.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/oat-milk.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oat-milk.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/oat-milk.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oat-milk.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oat-milk.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/jasmine.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/jasmine.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/jasmine.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/jasmine.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/jasmine.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/jasmine.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/jasmine.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/matcha.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/matcha.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/matcha.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/matcha.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/matcha.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/matcha.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/matcha.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/drinks/oreo.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oreo.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/en/drinks/oreo.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oreo.html"/>
+  </url>
+  <url>
+    <loc>https://chachan.in.th/zh/drinks/oreo.html</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/drinks/oreo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/drinks/oreo.html"/>
   </url>
   <url>
     <loc>https://chachan.in.th/menu.html</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/menu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/menu.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/menu.html"/>
   </url>
   <url>
     <loc>https://chachan.in.th/en/menu.html</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/menu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/menu.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/menu.html"/>
   </url>
   <url>
     <loc>https://chachan.in.th/zh/menu.html</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://chachan.in.th/menu.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://chachan.in.th/en/menu.html"/>
     <xhtml:link rel="alternate" hreflang="zh" href="https://chachan.in.th/zh/menu.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chachan.in.th/menu.html"/>
   </url>
 </urlset>

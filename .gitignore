@@ -4,3 +4,13 @@
 # เก็บไว้ในเครื่องเท่านั้น เว็บใช้ไฟล์ที่ย่อแล้วในโฟลเดอร์ img/
 Existing Asset/
 .vercel
+
+# งานทดลองที่ไม่ได้ใช้ เก็บไว้ในเครื่องเท่านั้น
+glass/
+story/
+
+# หน้าตัวอย่างจาก `node tools/pages.mjs preview` (สร้างใหม่ได้เสมอ)
+film/*.html
+film/en/
+film/zh/
+film/drinks/
