@@ -55,6 +55,13 @@ ${foot}
 }
 const written = [], links = (rows) => `  <div class="links">\n${rows.map((r) => `    ${r}`).join("\n")}\n  </div>`, out = (href, t) => `<a href="${href}" target="_blank" rel="noopener">${t}</a>`;
 const contact = [out(LINE, "LINE @chachan.tea"), ...SHOP.sameAs.map((h) => out(h, h.includes("instagram") ? "Instagram" : "Facebook")), `<a href="tel:${SHOP.telephone}">095-957-6293</a>`, `<a href="mailto:${SHOP.email}">${SHOP.email}</a>`];
+// the mixing game is in Thai, so only the Thai home page invites people to it
+const PLAY = `
+  <section class="play" aria-labelledby="play">
+    <a href="diy/" tabindex="-1" aria-hidden="true"><img src="img/diy-1500.webp" srcset="img/diy-800.webp 800w, img/diy-1500.webp 1500w" sizes="(min-aspect-ratio:118/100) 52vw, 92vw" width="1500" height="1000" loading="lazy" decoding="async" alt=""></a>
+    <div><h2 id="play">ผสมชาเองได้<wbr>ในเกม</h2><p>เลือกชา นม และท็อปปิ้งเอง แล้วดูว่าแก้วของคุณจะกลายเป็นอะไร ชงแล้วส่งสูตรเข้าประกวดได้ด้วย</p><a class="more" href="diy/">เล่นเกม ชาฉัน DIY</a></div>
+  </section>
+`;
 const branches = (l) => `<div class="branches" id="branches">${branchesHTML(C[l].branches, UI[l].order("{}"))}</div>`;
 const beat = (f, h, p, { step = "", cls = "" } = {}) => `      <div class="beat${cls && ` ${cls}`}" data-f="${f}"${step && ` data-step="${esc(step)}"`}><h2>${h}</h2>${p}</div>`;
 const pic = (d, alt, lazy) => `<picture class="poster"><source media="(min-aspect-ratio:118/100)" type="image/avif" srcset="${d}/L-2560/0000.avif"><source media="(min-aspect-ratio:68/100)" type="image/avif" srcset="${d}/S-1200/0000.avif"><source type="image/avif" srcset="${d}/P-1080/0000.avif"><source media="(min-aspect-ratio:118/100)" srcset="${d}/L-old/0000.webp"><source media="(min-aspect-ratio:68/100)" srcset="${d}/S-old/0000.webp"><img src="${d}/P-old/0000.webp" alt="${esc(alt)}"${lazy ? ' loading="lazy"' : ' fetchpriority="high"'}></picture>`;
@@ -62,7 +69,7 @@ const pic = (d, alt, lazy) => `<picture class="poster"><source media="(min-aspec
 for (const l of Object.keys(LANGS)) {
   const u = UI[l], T = C[l], H = HOME[l], M = MENU[l], name = NAMES[l];
   /* ── the film ── */
-  shell(l, "", { title: H.title, desc: H.desc, image: "img/og-chachan.jpg", script: "page.js", data: { three: u.reel, price: u.price }, nav: { logo: "#top", menu: `<a href="#menu">${u.menu}</a>` },
+  shell(l, "", { title: H.title, desc: H.desc, image: "img/og-chachan.jpg", script: "page.js", data: { three: u.reel, price: u.price }, nav: { logo: "#top", menu: `<a href="#menu">${u.menu}</a>${l === "th" ? `<a href="diy/">เกม</a>` : ""}` },
     head: LIVE ? `<script type="application/ld+json">\n${JSON.stringify({ "@context": "https://schema.org", "@type": "CafeOrCoffeeShop", name: "ChaChan ชาฉัน", alternateName: "ChaChan Thai Tea", url: SITE + LANGS[l].dir, description: H.desc, image: SITE + "img/og-chachan.jpg", ...SHOP, aggregateRating: { "@type": "AggregateRating", ratingValue: String(T.stats[2].value), reviewCount: String(T.stats[3].value) } }, null, 1).replaceAll("<", "\\u003c")}\n</script>\n` : "",
     main: () => `<main>
   <!-- the film: one sticky picture, driven by scroll. data-f is the frame where each line of copy rests -->
@@ -84,7 +91,7 @@ ${H.beats.map(([f, h, p, cls]) => cls === "hero" ? `      <div class="beat hero"
   <section id="order" class="order" aria-label="${u.where}">
     ${branches(l)}
   </section>
-</main>`,
+${l === "th" ? PLAY : ""}</main>`,
     foot: `  <p class="next">${text(H.next, l)}</p>\n${links([...contact, `<a href="menu.html">${u.all}</a>`])}` });
 
   /* ── six drinks ── */
@@ -163,5 +170,5 @@ if (LIVE) { fs.writeFileSync(`${WEB}/404.html`, `<!doctype html>
 </html>
 `);
   const page = [...new Set(written.map((f) => f.replace(/^(en|zh)\//, "")))], alt = (p) => [...Object.keys(LANGS).map((k) => [k, k]), ["x-default", "th"]].map(([h, k]) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${SITE}${LANGS[k].dir}${p}"/>`).join("\n");
-  fs.writeFileSync(`${WEB}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${page.flatMap((p) => Object.values(LANGS).map((x) => `  <url>\n    <loc>${SITE}${x.dir}${p}</loc>\n${alt(p)}\n  </url>`)).join("\n")}\n</urlset>\n`); }
+  fs.writeFileSync(`${WEB}/sitemap.xml`, `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n  <url>\n    <loc>${SITE}diy/</loc>\n  </url>\n${page.flatMap((p) => Object.values(LANGS).map((x) => `  <url>\n    <loc>${SITE}${x.dir}${p}</loc>\n${alt(p)}\n  </url>`)).join("\n")}\n</urlset>\n`); }
 console.log(mode, "wrote", written.length, "pages to", OUT);

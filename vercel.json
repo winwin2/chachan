@@ -1,5 +1,6 @@
 {
   "trailingSlash": true,
+  "regions": ["sin1"],
   "headers": [
     {
       "source": "/film/(f|d|s)/(.*)",

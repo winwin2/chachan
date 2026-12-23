@@ -71,6 +71,11 @@ nav a:hover{text-decoration:underline;text-underline-offset:7px;text-decoration-
 .branches div{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;margin-top:8px}
 .branches a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:6px;text-decoration-thickness:1.5px}
 
+.play{position:relative;z-index:1;margin-top:-1px;background:var(--deep);display:grid;grid-template-columns:52fr 40fr;gap:clamp(30px,5vw,96px);align-items:center;padding:clamp(56px,7vw,120px) var(--pad) 0}
+.play img{display:block;width:100%;height:auto;border-radius:10px}
+.play h2{font-size:clamp(30px,3.2vw,76px)}
+.play p{margin:12px 0 26px;max-width:32em}
+.tall .play{grid-template-columns:1fr;gap:24px}
 footer{position:relative;z-index:1;margin-top:-1px;background:var(--deep);padding:clamp(64px,9vw,150px) var(--pad) 48px}
 .next{font:600 clamp(25px,3vw,58px)/1.42 Fahkwang,Anuphan,sans-serif;letter-spacing:-.012em;max-width:23ch;text-wrap:balance}
 .links{display:flex;flex-wrap:wrap;gap:2px 30px;margin-top:clamp(40px,6vw,90px)}
@@ -94,7 +99,7 @@ footer{position:relative;z-index:1;margin-top:-1px;background:var(--deep);paddin
 .tall .branches h2{font-size:25px}
 .tall .branches div{justify-content:flex-start;margin-top:2px}
 @media (max-width:480px){nav{gap:18px}.langs{gap:12px}}
-@media (max-width:350px){nav{gap:12px}}
+@media (max-width:350px){nav{gap:10px}.langs{gap:10px}}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shots img.up{transition:none}}
 /* before scripts run, the page still reads top to bottom */

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ชาฉัน DIY เกมผสมชาในแบบของคุณ</title>
+<meta name="description" content="เลือกชา นม และท็อปปิ้งจากเมนู DIY ของชาฉัน ผสมเอง แล้วดูว่าแก้วของคุณจะกลายเป็นอะไร">
+<meta name="theme-color" content="#14110E">
+<meta property="og:title" content="ชาฉัน DIY เกมผสมชาในแบบของคุณ">
+<meta property="og:description" content="ผสมเอง แล้วดูว่าแก้วของคุณจะกลายเป็นอะไร">
+<meta property="og:type" content="website"><meta property="og:url" content="https://chachan.in.th/diy/">
+<meta property="og:image" content="https://chachan.in.th/img/og-diy.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://chachan.in.th/diy/">
+<link rel="icon" href="../img/logo-mark-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Fahkwang:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro">
+<canvas id="c" aria-hidden="true"></canvas>
+<header>
+  <a class="logo" href="../" aria-label="กลับหน้าแรกชาฉัน"></a>
+  <p id="sum" hidden><span>ราคาตอนนี้</span> <b></b></p>
+  <div class="tools">
+    <button id="again" type="button" hidden>เริ่มใหม่</button>
+    <button id="bookbtn" type="button">สมุด<span>สะสม</span> <b></b></button>
+    <button id="mute" type="button" aria-pressed="false">เสียง</button>
+  </div>
+</header>
+<main>
+  <section id="intro">
+    <h1>ชาฉัน DIY</h1>
+    <p>ผสมชาเองทีละอย่าง แล้วดูว่าแก้วของคุณจะกลายเป็นอะไร</p>
+    <button id="go" class="big" type="button" disabled>กำลังเตรียมบาร์</button>
+    <p class="small">ส่งสูตรเข้าประกวดได้ สูตรไหนชนะ ทุกคนที่ส่งสูตรนั้นมาได้ดื่มฟรี</p>
+  </section>
+  <ul id="bill" aria-label="ของที่ใส่แล้ว" hidden></ul>
+  <section id="bench" hidden>
+    <div class="ask"><h2 id="q" aria-live="polite"></h2><p id="hint"></p></div>
+    <div id="tray"></div>
+    <button id="skip" type="button"></button>
+  </section>
+  <section id="gauge" hidden aria-label="ระดับความหวาน">
+    <div class="tube"><i></i></div><div class="marks"></div>
+  </section>
+  <svg id="ring" viewBox="0 0 100 100" hidden aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle class="k" cx="50" cy="50" r="46" pathLength="100"/></svg>
+  <article id="card" hidden tabindex="-1">
+    <p class="why"><b></b> <span></span></p>
+    <h2></h2>
+    <p class="sub"></p>
+    <p class="quip"></p>
+    <p class="pts"><b></b> แต้ม <span></span></p>
+    <div class="acts"><button id="send" class="big" type="button">ส่งสูตรเข้าประกวด</button><button id="more" type="button">ชงแก้วใหม่</button><button id="save" type="button">บันทึกรูป</button></div>
+    <dl class="stats"></dl>
+    <ul class="lines"></ul>
+    <p class="note"></p>
+  </article>
+</main>
+<dialog id="form" aria-labelledby="ft">
+  <form method="dialog" novalidate>
+    <h2 id="ft">ส่งสูตรเข้าประกวด</h2>
+    <p class="what"></p>
+    <label>ชื่อเล่น<input name="nick" maxlength="40" autocomplete="nickname" required></label>
+    <label>เบอร์โทรหรือ LINE ID<input name="contact" maxlength="60" autocomplete="tel" required></label>
+    <label>ตั้งชื่อแก้วนี้เอง (ไม่ใส่ก็ได้)<input name="own" maxlength="60" autocomplete="off"></label>
+    <label class="trap" aria-hidden="true">เว็บไซต์<input name="site" tabindex="-1" autocomplete="off"></label>
+    <label class="ok"><input type="checkbox" name="ok" required><span>ยินยอมให้ร้านชาฉันเก็บชื่อและช่องทางติดต่อนี้ เพื่อติดต่อเรื่องผลประกวดสูตรเท่านั้น</span></label>
+    <p class="err" role="alert"></p>
+    <div class="acts"><button class="big" type="submit" value="send">ส่งสูตร</button><button type="button" value="no">ยังไม่ส่ง</button></div>
+  </form>
+  <div class="done" hidden><h2>ร้านได้รับสูตรแล้ว</h2><p></p><button class="big" type="button">กลับไปที่แก้ว</button></div>
+</dialog>
+<dialog id="book" aria-labelledby="bt"><h2 id="bt">สมุดสะสม</h2>
+  <p class="total"><b></b> แต้ม</p><p class="rank"></p><p class="next"></p>
+  <h3>ปฏิกิริยา</h3><p class="n"></p><ul class="fx"></ul>
+  <h3>สูตรลับ</h3><ul class="hush"></ul>
+  <section class="mine"><h3>แก้วที่ชงไว้</h3><ol class="cups"></ol></section>
+  <p class="small">สูตรเดิมนับแต้มครั้งเดียว แต้มเก็บไว้ในเครื่องนี้และใช้ในเกมเท่านั้น</p><button type="button" class="big">ปิด</button></dialog>
+<noscript><p class="stop">เกมนี้ต้องเปิด JavaScript ก่อน</p></noscript>
+<script type="module" src="game.js"></script>
+</body>
+</html>

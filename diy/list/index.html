@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>สูตรที่ลูกค้าส่งมา ชาฉัน DIY</title>
+<link rel="icon" href="../../img/logo-mark-white.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Fahkwang:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F7F2EA;--ink:#2B2520;--tea:#B4551F;--line:#E0D6C7}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{background:var(--cream);color:var(--ink);font:500 17px/1.6 Anuphan,sans-serif;padding:32px max(20px,4vw) 80px;max-width:1180px;margin:auto}
+h1,h2{font:600 1em/1.3 Fahkwang,Anuphan,sans-serif}h1{font-size:34px}h2{font-size:22px}
+button,input{font:inherit;color:inherit}button{min-height:44px;cursor:pointer;background:none;border:0;padding:0 6px;text-decoration:underline;text-underline-offset:4px}
+button.big{background:var(--ink);color:var(--cream);border-radius:99px;padding:0 24px;text-decoration:none;font-weight:600}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:2px solid var(--tea);outline-offset:2px}
+#gate{max-width:360px;margin-top:22px}#gate input{display:block;width:100%;background:#fff;border:1.5px solid #cfc5b6;border-radius:12px;padding:11px 14px;margin:4px 0 14px}
+.err{color:#A32614;margin-top:10px}.top{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:10px 0 22px}
+.row{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:92px 1fr auto;gap:4px 20px;align-items:start}
+.n{font:600 34px/1.1 Fahkwang,sans-serif;font-variant-numeric:tabular-nums}.n small{font:500 15px Anuphan;display:block}
+.row p{font-size:16px;color:#5d5348}.row .part{color:var(--ink)}.row>*{min-width:0}.people{grid-column:2/-1;overflow-x:auto}table{border-collapse:collapse;min-width:520px;width:100%;font-size:16px;margin-top:8px}th,td{text-align:left;padding:4px 14px 4px 0;border-top:1px solid var(--line);vertical-align:middle}th{font-weight:600;border:0}
+@media(max-width:640px){.row{grid-template-columns:64px 1fr}.row>div:nth-child(3),.people{grid-column:1/-1}}
+</style>
+</head>
+<body>
+<h1>สูตรที่ลูกค้าส่งมา</h1>
+<form id="gate"><label>รหัสของร้าน<input type="password" name="pass" autocomplete="current-password" required></label><button class="big">เปิดดู</button><p class="err" role="alert"></p></form>
+<main hidden><div class="top"><p id="sum"></p><button id="csv" class="big">ดาวน์โหลดเป็น Excel (CSV)</button><button id="re">โหลดใหม่</button></div><div id="rows"></div></main>
+<script type="module">
+const $ = (s, e = document) => e.querySelector(s), el = (t, p = {}, ...k) => { const n = Object.assign(document.createElement(t), p); n.append(...k); return n; }; let pass = sessionStorage.getItem("diy-pass") || "";
+const api = async (q = "", method = "GET") => { const r = await fetch("/api/diy/" + q, { method, headers: { "x-pass": encodeURIComponent(pass) === pass ? pass : "" } }), d = await r.json().catch(() => ({ why: "ระบบไม่ตอบ" })); if (!r.ok) throw new Error(d.why || "ระบบไม่ตอบ"); return d; };
+const when = (s) => new Date(s).toLocaleString("th-TH", { dateStyle: "medium", timeStyle: "short" });
+async function load() {
+  const d = await api(); sessionStorage.setItem("diy-pass", pass); $("#gate").hidden = true; $("main").hidden = false; $("#sum").textContent = d.total ? `ส่งมา ${d.total} ครั้ง รวม ${d.recipes.length} สูตร เรียงจากสูตรที่คนส่งซ้ำกันมากที่สุด` : "ยังไม่มีใครส่งสูตรมา"; $("#csv").disabled = !d.total;
+  $("#rows").replaceChildren(...d.recipes.map((r) => { const box = el("div", { className: "people", hidden: true }), b = el("button", { type: "button", textContent: "ดูรายชื่อ" }); b.setAttribute("aria-expanded", "false");
+    b.onclick = async () => { if (!box.hidden) { box.hidden = true; b.textContent = "ดูรายชื่อ"; b.setAttribute("aria-expanded", "false"); return; } b.disabled = true; try { const x = await api("?key=" + encodeURIComponent(r.key)); box.replaceChildren(table(r, x.people)); box.hidden = false; b.textContent = "ปิดรายชื่อ"; b.setAttribute("aria-expanded", "true"); } catch (e) { alert(e.message); } b.disabled = false; };
+    return el("div", { className: "row" }, el("div", { className: "n" }, String(r.count), el("small", { textContent: "คน" })), el("div", {}, el("h2", { textContent: r.title }), el("p", { className: "part", textContent: r.part }), el("p", { textContent: r.lines.join(", ") }), el("p", { textContent: `สูตรที่ ${r.no.toLocaleString()} ราคา ${r.price} บาท ได้${r.reaction} ${r.points.toLocaleString()} แต้ม` })), el("div", {}, b), box); }));
+}
+function table(r, people) { const body = el("tbody"); for (const p of people) { const x = el("button", { type: "button", textContent: "ลบ" }), tr = el("tr", {}, ...[p.nick, p.contact, p.own || "", when(p.at)].map((t) => el("td", { textContent: t })), el("td", {}, x)); x.onclick = async () => { if (!confirm(`ลบ ${p.nick} ออกจากสูตรนี้ถาวรไหม`)) return; try { await api(`?key=${encodeURIComponent(r.key)}&id=${p.id}`, "DELETE"); tr.remove(); } catch (e) { alert(e.message); } }; body.append(tr); } return el("table", {}, el("thead", {}, el("tr", {}, ...["ชื่อเล่น", "ติดต่อ", "ชื่อแก้วที่ตั้งเอง", "ส่งเมื่อ", ""].map((t) => el("th", { textContent: t })))), body); }
+$("#gate").onsubmit = async (e) => { e.preventDefault(); pass = e.target.pass.value; $(".err").textContent = ""; try { await load(); } catch (x) { $(".err").textContent = x.message; } };
+$("#re").onclick = () => load().catch((e) => alert(e.message));
+$("#csv").onclick = async (e) => { const b = e.target; b.disabled = true; try { const d = await api("?key=all"), safe = (v) => { let s = String(v ?? ""); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return `"${s.replaceAll('"', '""')}"`; }, rows = [["ส่งเมื่อ", "ชื่อเล่น", "ติดต่อ", "สูตรที่", "ชื่อเมนู", "ส่วนผสม", "ราคา", "แต้มในเกม", "ชื่อที่ตั้งเอง"], ...d.people.map((p) => [when(p.at), p.nick, /^0\d+$/.test(p.contact) ? `'${p.contact}` : p.contact, p.no, p.title, p.lines.join(", "), p.price, p.points, p.own])]; const a = el("a", { href: URL.createObjectURL(new Blob(["\ufeff" + rows.map((r) => r.map(safe).join(",")).join("\r\n")], { type: "text/csv" })), download: "chachan-diy.csv" }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); } catch (x) { alert(x.message); } b.disabled = false; };
+if (pass) load().catch(() => { pass = ""; sessionStorage.removeItem("diy-pass"); });
+</script>
+</body>
+</html>
